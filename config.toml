@@ -1,0 +1,16 @@
+# config.toml
+
+# Source directory from which to perform the backup
+# Specify the full path of the directory from which you want to perform the backup.
+# Modify the path according to your needs.
+source = "C:/Path/To/Source/Directory"
+
+# Destination directory where to save the backup
+# Specify the full path of the directory where you want to save the backup.
+destination = "D:/Path/To/Backup/Directory"
+
+# Type of file to include in the backup.
+# Use "*" to include all files.
+# You can specify a file extension to include only certain types of files, for example ".txt", ".jpg", etc.
+# If you want to include multiple types of files, separate them with a comma, for example ".txt,.jpg".
+file_type = "*"
